@@ -1,0 +1,55 @@
+{
+  "kind": "collectionType",
+  "collectionName": "blog_components",
+  "info": {
+    "singularName": "blog-component",
+    "pluralName": "blog-components",
+    "displayName": "blogComponent"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "title"
+    },
+    "keywords": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "author": {
+      "type": "component",
+      "component": "author-component.author-component",
+      "repeatable": false
+    },
+    "highlighted_description": {
+      "type": "text"
+    },
+    "blog_category": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::blog-category.blog-category",
+      "inversedBy": "blog_components"
+    },
+    "short_description": {
+      "type": "richtext"
+    },
+    "long_description": {
+      "type": "richtext"
+    }
+  }
+}

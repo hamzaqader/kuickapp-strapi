@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_reviews_components_reviews_components",
+  "info": {
+    "displayName": "reviewsComponents"
+  },
+  "options": {},
+  "attributes": {
+    "left": {
+      "type": "component",
+      "component": "left-components.left-components",
+      "repeatable": false
+    },
+    "right": {
+      "type": "component",
+      "component": "right-components.right-components",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

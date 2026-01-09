@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_join_button_components_join_button_components",
+  "info": {
+    "displayName": "joinButtonComponents"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

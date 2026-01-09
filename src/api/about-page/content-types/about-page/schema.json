@@ -1,0 +1,25 @@
+{
+  "kind": "singleType",
+  "collectionName": "about_pages",
+  "info": {
+    "singularName": "about-page",
+    "pluralName": "about-pages",
+    "displayName": "AboutPage"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "team_section": {
+      "type": "component",
+      "component": "team-section.team-section",
+      "repeatable": false
+    },
+    "empower_section": {
+      "type": "component",
+      "component": "card-section.card-section",
+      "repeatable": false
+    }
+  }
+}

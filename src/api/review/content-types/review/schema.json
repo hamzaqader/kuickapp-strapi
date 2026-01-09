@@ -1,0 +1,25 @@
+{
+  "kind": "collectionType",
+  "collectionName": "reviews",
+  "info": {
+    "singularName": "review",
+    "pluralName": "reviews",
+    "displayName": "review"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "left": {
+      "type": "component",
+      "component": "left-components.left-components",
+      "repeatable": false
+    },
+    "right": {
+      "type": "component",
+      "component": "right-components.right-components",
+      "repeatable": false
+    }
+  }
+}

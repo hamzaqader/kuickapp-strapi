@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_service_services",
+  "info": {
+    "displayName": "Service"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "Links": {
+      "type": "component",
+      "component": "link.links",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

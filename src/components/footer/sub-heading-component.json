@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_footer_sub_heading_components",
+  "info": {
+    "displayName": "SubHeadingComponent"
+  },
+  "options": {},
+  "attributes": {
+    "subHeading": {
+      "type": "component",
+      "component": "sub-heading-component.sub-heading",
+      "repeatable": false
+    },
+    "Footer": {
+      "type": "component",
+      "component": "link.footer-links",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

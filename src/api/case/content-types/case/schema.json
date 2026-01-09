@@ -1,0 +1,74 @@
+{
+  "kind": "collectionType",
+  "collectionName": "cases",
+  "info": {
+    "singularName": "case",
+    "pluralName": "cases",
+    "displayName": "case"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "tag": {
+      "type": "string"
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "background_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "detail_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "title"
+    },
+    "detail_title_line_1": {
+      "type": "text"
+    },
+    "detail_title_line_2": {
+      "type": "text"
+    },
+    "impact": {
+      "type": "component",
+      "component": "impact-components.impact-components",
+      "repeatable": false
+    },
+    "steps": {
+      "type": "component",
+      "component": "steps-components.steps-components",
+      "repeatable": true
+    },
+    "description": {
+      "type": "richtext"
+    }
+  }
+}

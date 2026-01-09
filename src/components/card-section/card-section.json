@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_card_section_card_sections",
+  "info": {
+    "displayName": "cardSection"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "cards": {
+      "type": "component",
+      "component": "cards-components.cards-components",
+      "repeatable": true
+    },
+    "description": {
+      "type": "richtext"
+    }
+  },
+  "config": {}
+}

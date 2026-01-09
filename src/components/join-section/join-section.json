@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_join_section_join_sections",
+  "info": {
+    "displayName": "joinSection"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "heading": {
+      "type": "string"
+    },
+    "requestButton": {
+      "type": "component",
+      "component": "request-button-components.request-button-components",
+      "repeatable": false
+    },
+    "joinButton": {
+      "type": "component",
+      "component": "join-button-components.join-button-components",
+      "repeatable": false
+    },
+    "description": {
+      "type": "richtext"
+    }
+  },
+  "config": {}
+}

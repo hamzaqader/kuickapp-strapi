@@ -1,0 +1,48 @@
+{
+  "kind": "singleType",
+  "collectionName": "footer_sections",
+  "info": {
+    "singularName": "footer-section",
+    "pluralName": "footer-sections",
+    "displayName": "footerSection"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "subHeading": {
+      "type": "component",
+      "component": "sub-heading-component.sub-heading",
+      "repeatable": false
+    },
+    "copyrightText": {
+      "type": "string"
+    },
+    "Services": {
+      "type": "component",
+      "component": "service.service",
+      "repeatable": true
+    },
+    "newsLetter": {
+      "type": "component",
+      "component": "news-letteer-components.news-letter",
+      "repeatable": false
+    },
+    "socials": {
+      "type": "component",
+      "component": "socials-component.socials-component",
+      "repeatable": true
+    }
+  }
+}

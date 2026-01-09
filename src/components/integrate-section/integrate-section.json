@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_integrate_section_integrate_sections",
+  "info": {
+    "displayName": "integrateSection"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "features": {
+      "type": "component",
+      "component": "features-component.features-component",
+      "repeatable": true,
+      "min": 4,
+      "max": 4
+    },
+    "description": {
+      "type": "richtext"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_platefrom_component_platefrom_components",
+  "info": {
+    "displayName": "platefromComponent"
+  },
+  "options": {},
+  "attributes": {
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "href": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

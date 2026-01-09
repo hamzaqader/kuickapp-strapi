@@ -1,0 +1,27 @@
+{
+  "kind": "singleType",
+  "collectionName": "price_pages",
+  "info": {
+    "singularName": "price-page",
+    "pluralName": "price-pages",
+    "displayName": "PricePage"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "packages": {
+      "type": "component",
+      "component": "price-components.price-components",
+      "repeatable": true,
+      "max": 4
+    },
+    "description": {
+      "type": "richtext"
+    }
+  }
+}

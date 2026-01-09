@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_features_with_descriprion_components_features_with_descriprion_components",
+  "info": {
+    "displayName": "featuresWithDescriprionComponents"
+  },
+  "options": {},
+  "attributes": {
+    "colorCode": {
+      "type": "string"
+    },
+    "heading": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "description": {
+      "type": "richtext"
+    }
+  },
+  "config": {}
+}

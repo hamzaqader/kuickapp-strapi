@@ -1,0 +1,24 @@
+{
+  "kind": "collectionType",
+  "collectionName": "job_employment_types",
+  "info": {
+    "singularName": "job-employment-type",
+    "pluralName": "job-employment-types",
+    "displayName": "job_employment_type"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "enumeration",
+      "enum": [
+        "Full-time",
+        "Part-time",
+        "Hourly",
+        "Contract"
+      ]
+    }
+  }
+}

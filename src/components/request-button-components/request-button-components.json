@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_request_button_components_request_button_components",
+  "info": {
+    "displayName": "requestButtonComponents"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string"
+    },
+    "href": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_impact_components_impact_components",
+  "info": {
+    "displayName": "impactComponents"
+  },
+  "options": {},
+  "attributes": {
+    "title_line_1": {
+      "type": "string"
+    },
+    "title_line_2": {
+      "type": "string"
+    },
+    "description": {
+      "type": "richtext"
+    }
+  },
+  "config": {}
+}

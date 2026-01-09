@@ -1,0 +1,26 @@
+{
+  "kind": "singleType",
+  "collectionName": "template_sections",
+  "info": {
+    "singularName": "template-section",
+    "pluralName": "template-sections",
+    "displayName": "TemplateSection"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "templates": {
+      "type": "component",
+      "component": "template.template",
+      "repeatable": true
+    },
+    "description": {
+      "type": "richtext"
+    }
+  }
+}

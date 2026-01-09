@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_header_button_header_buttons",
+  "info": {
+    "displayName": "headerButton"
+  },
+  "options": {},
+  "attributes": {
+    "Text": {
+      "type": "string"
+    },
+    "Link": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

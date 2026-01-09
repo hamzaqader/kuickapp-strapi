@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_metrics_components_metrics_components",
+  "info": {
+    "displayName": "metricsComponents",
+    "icon": "arrowLeft"
+  },
+  "options": {},
+  "attributes": {
+    "value": {
+      "type": "string"
+    },
+    "label": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

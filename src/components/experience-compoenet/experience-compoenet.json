@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_experience_compoenet_experience_compoenets",
+  "info": {
+    "displayName": "experienceCompoenet"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "Stats": {
+      "type": "component",
+      "component": "stats.stats",
+      "repeatable": true,
+      "min": 4,
+      "max": 4
+    },
+    "description": {
+      "type": "richtext"
+    }
+  },
+  "config": {}
+}

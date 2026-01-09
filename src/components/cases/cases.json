@@ -1,0 +1,73 @@
+{
+  "collectionName": "components_cases_cases",
+  "info": {
+    "displayName": "cases"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "background_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "detail_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "colorCode": {
+      "type": "string"
+    },
+    "tag": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "string"
+    },
+    "detail_title_line_1": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "impactComponents": {
+      "type": "component",
+      "component": "impact-components.impact-components",
+      "repeatable": false
+    },
+    "steps": {
+      "type": "component",
+      "component": "steps-components.steps-components",
+      "repeatable": true
+    },
+    "cases": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::case.case"
+    }
+  },
+  "config": {}
+}

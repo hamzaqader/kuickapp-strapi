@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_solutionbullet_points_component_solutionbullet_points_components",
+  "info": {
+    "displayName": "SolutionbulletPointsComponent"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

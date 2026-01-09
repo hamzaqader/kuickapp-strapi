@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_icon_components_icons",
+  "info": {
+    "displayName": "icon"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "alternativeText": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string"
+    },
+    "href": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

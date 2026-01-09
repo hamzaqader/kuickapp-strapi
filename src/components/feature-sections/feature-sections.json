@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_feature_sections_feature_sections",
+  "info": {
+    "displayName": "featureComponents"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "features": {
+      "type": "component",
+      "component": "features-components.features",
+      "repeatable": true,
+      "min": 6,
+      "max": 6
+    },
+    "description": {
+      "type": "richtext"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_price_section_price_sections",
+  "info": {
+    "displayName": "priceSection"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "packages": {
+      "type": "component",
+      "component": "price-components.price-components",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

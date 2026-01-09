@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_steps_components_steps_components",
+  "info": {
+    "displayName": "stepsComponents"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "badge_text": {
+      "type": "string"
+    },
+    "badge_bg_color": {
+      "type": "string"
+    },
+    "is_first": {
+      "type": "boolean"
+    },
+    "description": {
+      "type": "richtext"
+    }
+  },
+  "config": {}
+}

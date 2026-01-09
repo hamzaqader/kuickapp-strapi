@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_socials_component_socials_components",
+  "info": {
+    "displayName": "socialsComponent"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "href": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

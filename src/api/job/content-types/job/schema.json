@@ -1,0 +1,52 @@
+{
+  "kind": "collectionType",
+  "collectionName": "jobs",
+  "info": {
+    "singularName": "job",
+    "pluralName": "jobs",
+    "displayName": "job"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "tilte": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "tilte"
+    },
+    "salary": {
+      "type": "string"
+    },
+    "locations": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::job-location.job-location",
+      "mappedBy": "job"
+    },
+    "experience": {
+      "type": "string"
+    },
+    "job_experience": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::job-experience.job-experience"
+    },
+    "job_employment_type": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::job-employment-type.job-employment-type"
+    },
+    "job_workplace_type": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::job-workplace-type.job-workplace-type"
+    },
+    "description": {
+      "type": "richtext"
+    }
+  }
+}

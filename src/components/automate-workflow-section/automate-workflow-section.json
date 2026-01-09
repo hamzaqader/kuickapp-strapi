@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_automate_workflow_section_automate_workflow_sections",
+  "info": {
+    "displayName": "automateWorkflowSection"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "automateWorkflow": {
+      "type": "component",
+      "component": "automate-component.automate-component",
+      "repeatable": true,
+      "min": 3,
+      "max": 3
+    },
+    "description": {
+      "type": "richtext"
+    }
+  },
+  "config": {}
+}

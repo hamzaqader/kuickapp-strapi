@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_right_components_right_components",
+  "info": {
+    "displayName": "rightComponents"
+  },
+  "options": {},
+  "attributes": {
+    "review": {
+      "type": "text"
+    },
+    "person": {
+      "type": "component",
+      "component": "person-components.person-components",
+      "repeatable": false
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

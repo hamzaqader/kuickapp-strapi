@@ -1,0 +1,23 @@
+{
+  "kind": "collectionType",
+  "collectionName": "job_workplace_types",
+  "info": {
+    "singularName": "job-workplace-type",
+    "pluralName": "job-workplace-types",
+    "displayName": "job_workplace_type"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "enumeration",
+      "enum": [
+        "On-site",
+        "Hybrid",
+        "Remote"
+      ]
+    }
+  }
+}

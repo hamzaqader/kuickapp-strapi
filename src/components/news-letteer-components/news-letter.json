@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_news_letteer_components_news_letters",
+  "info": {
+    "displayName": "newsLetter"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "buttonText": {
+      "type": "string"
+    },
+    "is_hidden": {
+      "type": "boolean"
+    },
+    "description": {
+      "type": "richtext"
+    }
+  },
+  "config": {}
+}

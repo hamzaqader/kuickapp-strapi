@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_team_section_team_sections",
+  "info": {
+    "displayName": "TeamSection"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "metrics": {
+      "type": "component",
+      "component": "metrics-components.metrics-components",
+      "repeatable": true,
+      "min": 4,
+      "max": 4
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "description": {
+      "type": "richtext"
+    }
+  },
+  "config": {}
+}

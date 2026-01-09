@@ -1,0 +1,62 @@
+{
+  "kind": "singleType",
+  "collectionName": "solution_pages",
+  "info": {
+    "singularName": "solution-page",
+    "pluralName": "solution-pages",
+    "displayName": "SolutionPage"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "solution_hero": {
+      "type": "component",
+      "component": "platform-components.platform-components",
+      "repeatable": false
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "automateWorkflow_section": {
+      "type": "component",
+      "component": "automate-workflow-section.automate-workflow-section",
+      "repeatable": false,
+      "min": 3,
+      "max": 3
+    },
+    "integrate_section": {
+      "type": "component",
+      "component": "integrate-section.integrate-section",
+      "repeatable": false
+    },
+    "function_section": {
+      "type": "component",
+      "component": "function-section.function-section",
+      "repeatable": false
+    },
+    "erpPlatefrom_section": {
+      "type": "component",
+      "component": "empower-section.empower-section",
+      "repeatable": false
+    },
+    "case_section": {
+      "type": "component",
+      "component": "case-study.case-study",
+      "repeatable": false
+    },
+    "review_section": {
+      "type": "component",
+      "component": "review.review",
+      "repeatable": false
+    }
+  }
+}

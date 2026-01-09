@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_sub_heading_component_sub_headings",
+  "info": {
+    "displayName": "SubHeading"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string"
+    },
+    "bold_text": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

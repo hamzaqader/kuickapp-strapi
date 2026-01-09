@@ -1,0 +1,29 @@
+{
+  "kind": "collectionType",
+  "collectionName": "job_locations",
+  "info": {
+    "singularName": "job-location",
+    "pluralName": "job-locations",
+    "displayName": "job_location"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "enumeration",
+      "enum": [
+        "Karachi",
+        "Lahore",
+        "Islamabad"
+      ]
+    },
+    "job": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::job.job",
+      "inversedBy": "locations"
+    }
+  }
+}

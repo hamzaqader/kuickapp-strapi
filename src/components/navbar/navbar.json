@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_navbar_navbars",
+  "info": {
+    "displayName": "Navbar"
+  },
+  "options": {},
+  "attributes": {
+    "NavItem": {
+      "type": "string"
+    },
+    "Links": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

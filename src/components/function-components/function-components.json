@@ -1,0 +1,38 @@
+{
+  "collectionName": "components_function_components_function_components",
+  "info": {
+    "displayName": "functionComponents"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "icon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "bulletPoints": {
+      "type": "component",
+      "component": "solutionbullet-points-component.solutionbullet-points-component",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,30 @@
+{
+  "collectionName": "components_standout_section_standout_sections",
+  "info": {
+    "displayName": "standoutSection"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "features": {
+      "type": "component",
+      "component": "features-with-descriprion-components.features-with-descriprion-components",
+      "repeatable": true,
+      "min": 4,
+      "max": 4
+    },
+    "bulletPoints": {
+      "type": "component",
+      "component": "bullet-points-components.bullet-points-components",
+      "repeatable": true,
+      "min": 3,
+      "max": 3
+    },
+    "description": {
+      "type": "richtext"
+    }
+  },
+  "config": {}
+}

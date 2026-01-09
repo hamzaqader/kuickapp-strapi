@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_image_components_image_components",
+  "info": {
+    "displayName": "imageComponents"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "alternativeText": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string"
+    },
+    "height": {
+      "type": "decimal"
+    },
+    "width": {
+      "type": "decimal"
+    },
+    "mime": {
+      "type": "string"
+    },
+    "size": {
+      "type": "decimal"
+    },
+    "logo": {
+      "type": "component",
+      "component": "logo.logo",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

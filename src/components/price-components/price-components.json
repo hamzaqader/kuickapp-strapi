@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_price_components_price_components",
+  "info": {
+    "displayName": "priceComponents"
+  },
+  "options": {},
+  "attributes": {
+    "price": {
+      "type": "string"
+    },
+    "is_month": {
+      "type": "boolean"
+    },
+    "title": {
+      "type": "string"
+    },
+    "features": {
+      "type": "component",
+      "component": "features-array.features-array",
+      "repeatable": true
+    },
+    "is_featured": {
+      "type": "boolean"
+    },
+    "featured_text": {
+      "type": "string"
+    },
+    "is_price_shown": {
+      "type": "boolean"
+    },
+    "description": {
+      "type": "richtext"
+    }
+  },
+  "config": {}
+}

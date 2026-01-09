@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_template_templates",
+  "info": {
+    "displayName": "template"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "is_featured": {
+      "type": "boolean"
+    },
+    "buttonhref": {
+      "type": "string"
+    },
+    "description": {
+      "type": "richtext"
+    }
+  },
+  "config": {}
+}

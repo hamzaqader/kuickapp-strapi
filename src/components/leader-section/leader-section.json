@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_leader_section_leader_sections",
+  "info": {
+    "displayName": "leaderSection"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

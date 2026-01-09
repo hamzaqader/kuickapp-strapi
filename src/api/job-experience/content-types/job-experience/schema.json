@@ -1,0 +1,24 @@
+{
+  "kind": "collectionType",
+  "collectionName": "job_experiences",
+  "info": {
+    "singularName": "job-experience",
+    "pluralName": "job-experiences",
+    "displayName": "job_experience"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "enumeration",
+      "enum": [
+        "Internship",
+        "Beginner level",
+        "Intermediate level",
+        "Senior level"
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "kind": "singleType",
+  "collectionName": "join_sections",
+  "info": {
+    "singularName": "join-section",
+    "pluralName": "join-sections",
+    "displayName": "joinSection"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "join_section": {
+      "type": "component",
+      "component": "join-section.join-section",
+      "repeatable": false
+    }
+  }
+}

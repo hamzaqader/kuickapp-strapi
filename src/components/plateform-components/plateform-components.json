@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_plateform_components_plateform_components",
+  "info": {
+    "displayName": "plateformComponents"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "platforms": {
+      "type": "component",
+      "component": "platefrom-component.platefrom-component",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}
